@@ -1,0 +1,243 @@
+{
+  "title": "Wewe Gombel di Pohon Aren",
+  "source": "Legenda Wewe Gombel — Jawa",
+  "duration_seconds": 39,
+  "format": "YouTube Shorts horor, vertikal 720x1280",
+  "shots_count": 13,
+  "shot_duration_seconds": 3,
+  "shot_durations": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+  ],
+  "total_vo_kata": 61,
+  "style": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge.",
+  "characters_locked": {
+    "dimas": "Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals",
+    "wewe_gombel": "Wewe Gombel, a gentle elderly Indonesian woman with extremely long black hair completely covering her face, wearing a modest long dark dress, with a soft hunched posture",
+    "warga": "a small group of Indonesian villagers seen mostly from behind as dark silhouettes, carrying warm amber lanterns",
+    "location": "one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog"
+  },
+  "narrator": "Aoede via Speko google-tts — tempo sedikit lambat, tenang/misterius, jeda sebelum reveal dan twist. Jangan percepat narator.",
+  "karaoke": {
+    "font_size_px": 70,
+    "lines": 1,
+    "margin_v": 210,
+    "note": "Kata aktif kuning, kata berikut putih, timing faster-whisper."
+  },
+  "title_card": {
+    "text": "WEWE GOMBEL DI POHON AREN",
+    "font": "Bebas Neue, putih outline hitam",
+    "timing": "detik 0-2",
+    "position": "tengah-atas, y=20% tinggi frame"
+  },
+  "backsound": {
+    "track": "generated dark horror drone bed",
+    "status": "Track tetap lama tidak ada dan yuri pernah bilang skip; gunakan drone gelap hasil generate + ambience/SFX tipis."
+  },
+  "sfx": [
+    {
+      "shot": 1,
+      "timing": "0-3s",
+      "usulan": "Angin daun aren dan jangkrik tipis."
+    },
+    {
+      "shot": 2,
+      "timing": "3-6s",
+      "usulan": "Langkah warga jauh dan lentera berderit tipis."
+    },
+    {
+      "shot": 7,
+      "timing": "18-21s",
+      "usulan": "Gesekan sisir kayu pada rambut sangat tipis."
+    },
+    {
+      "shot": 9,
+      "timing": "24-27s",
+      "usulan": "Lentera bergetar/berderit tipis lalu sunyi."
+    }
+  ],
+  "twist": "Wewe Gombel tidak menculik; ia menyembunyikan anak-anak yang ditelantarkan, dan Dimas tidak mau pulang.",
+  "shots": [
+    {
+      "shot": 1,
+      "detik_mulai": 0,
+      "detik_selesai": 3,
+      "fungsi": "HOOK",
+      "angle": "WIDE",
+      "deskripsi_visual": "Pohon aren tua menjulang di tepi desa; warga kecil berlentera menyebar di jalan tanah, mencari Dimas dalam kabut malam.",
+      "vo": "Dimas hilang sejak pagi.",
+      "vo_kata": 4,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog, a small group of Indonesian villagers seen mostly from behind as dark silhouettes, carrying warm amber lanterns spread along the dirt path searching, the ancient aren palm towering above them, sorrowful quiet mood. No text, no watermark.",
+      "catatan_transisi": "Warga berhenti dalam pose netral menghadap pohon; arah hadap sama dengan shot 2.",
+      "gerak": "Kabut melayang pelan; pohon dan warga diam."
+    },
+    {
+      "shot": 2,
+      "detik_mulai": 3,
+      "detik_selesai": 6,
+      "fungsi": "Pencarian warga",
+      "angle": "PORTRAIT",
+      "deskripsi_visual": "Warga dari belakang berjalan pelan membawa lentera amber menyusuri jalan desa menuju pohon aren.",
+      "vo": "Warga mencari sampai malam.",
+      "vo_kata": 4,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Portrait shot from behind of a small group of Indonesian villagers seen mostly from behind as dark silhouettes, carrying warm amber lanterns walking slowly along the narrow dirt path toward one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog. No text, no watermark.",
+      "catatan_transisi": "Warga berhenti menghadap pohon, lentera stabil.",
+      "gerak": "Zoom kamera sangat pelan; latar tetap, pose warga selesai melangkah."
+    },
+    {
+      "shot": 3,
+      "detik_mulai": 6,
+      "detik_selesai": 9,
+      "fungsi": "Suasana / panggilan",
+      "angle": "WIDE",
+      "deskripsi_visual": "Barisan warga kecil berlentera di tepi ladang dan jalan, semua menghadap pohon aren yang gelap.",
+      "vo": "Namanya dipanggil berulang kali.",
+      "vo_kata": 4,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of a small group of Indonesian villagers seen mostly from behind as dark silhouettes, carrying warm amber lanterns standing in a loose line and calling toward one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog, empty dark branches above them. No text, no watermark.",
+      "catatan_transisi": "Semua warga diam menghadap pohon.",
+      "gerak": "Cahaya lentera berdenyut sangat tipis; latar dan tokoh diam."
+    },
+    {
+      "shot": 4,
+      "detik_mulai": 9,
+      "detik_selesai": 12,
+      "fungsi": "Bukti",
+      "angle": "EXTREME CLOSE-UP",
+      "deskripsi_visual": "Jejak kaki anak kecil di tanah lembap dan rumput hitam, berhenti mengarah ke batang pohon aren; cahaya lentera amber dari samping.",
+      "vo": "Jejak kecil berhenti di rumput.",
+      "vo_kata": 5,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Extreme close-up of small child footprints in damp earth and dark grass beside the thick trunk of one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog, warm amber lantern light from one side, no people visible. No text, no watermark.",
+      "catatan_transisi": "Jejak terakhir diam mengarah ke pohon.",
+      "gerak": "Zoom pelan pada jejak; rumput dan tanah diam."
+    },
+    {
+      "shot": 5,
+      "detik_mulai": 12,
+      "detik_selesai": 15,
+      "fungsi": "Jejak menuju pohon",
+      "angle": "WIDE",
+      "deskripsi_visual": "Jalan tanah dan jejak kecil mengarah lurus ke pohon aren tua; warga berlentera berhenti jauh di belakang.",
+      "vo": "Jejak itu menuju pohon aren.",
+      "vo_kata": 5,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot looking along the narrow dirt path with small footprints leading directly to one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog, a small group of Indonesian villagers seen mostly from behind as dark silhouettes, carrying warm amber lanterns stopped far behind. No text, no watermark.",
+      "catatan_transisi": "Warga dan pohon diam, komposisi mengarah ke dahan.",
+      "gerak": "Zoom pelan mengikuti arah jalan; latar tetap."
+    },
+    {
+      "shot": 6,
+      "detik_mulai": 15,
+      "detik_selesai": 18,
+      "fungsi": "Dimas ditemukan",
+      "angle": "PORTRAIT",
+      "deskripsi_visual": "Dimas duduk tenang di dahan tebal pohon aren, kaki menggantung, diterangi cahaya amber lembut dari bawah.",
+      "vo": "Di dahannya, Dimas duduk diam.",
+      "vo_kata": 5,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Portrait shot of Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals, sitting calmly on a thick horizontal branch of one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog, feet dangling, soft warm amber light from below. No text, no watermark.",
+      "catatan_transisi": "Dimas tetap duduk menghadap kamera, kaki diam.",
+      "gerak": "Zoom pelan; Dimas dan pohon diam dalam pose selesai."
+    },
+    {
+      "shot": 7,
+      "detik_mulai": 18,
+      "detik_selesai": 21,
+      "fungsi": "Sisir rambut",
+      "angle": "EXTREME CLOSE-UP",
+      "deskripsi_visual": "Tangan tua Wewe Gombel memegang sisir kayu gelap dan menyisir rambut pendek Dimas; tirai rambut hitam sangat panjang memenuhi sisi frame.",
+      "vo": "Rambut panjang menyisir rambutnya.",
+      "vo_kata": 4,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Extreme close-up of Wewe Gombel, a gentle elderly Indonesian woman with extremely long black hair completely covering her face, wearing a modest long dark dress, with a soft hunched posture, one elderly hand holding a simple dark wooden comb and gently combing the short black hair of Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals, her extremely long black hair forming a dark curtain beside him, beside one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog. No text, no watermark.",
+      "catatan_transisi": "Sisir berhenti di rambut Dimas, tangan diam.",
+      "gerak": "Zoom pelan; tangan, sisir, dan rambut berada dalam pose selesai."
+    },
+    {
+      "shot": 8,
+      "detik_mulai": 21,
+      "detik_selesai": 24,
+      "fungsi": "Reveal Wewe Gombel",
+      "angle": "PORTRAIT",
+      "deskripsi_visual": "Wewe Gombel duduk di dahan di samping Dimas, wajah tertutup rambut hitam sangat panjang, memegang sisir kayu; Dimas tenang.",
+      "vo": "Di sampingnya... Wewe Gombel.",
+      "vo_kata": 4,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Portrait shot of Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals sitting calmly on a thick horizontal branch beside Wewe Gombel, a gentle elderly Indonesian woman with extremely long black hair completely covering her face, wearing a modest long dark dress, with a soft hunched posture, holding a simple dark wooden comb, both beside one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog. No text, no watermark.",
+      "catatan_transisi": "Keduanya tetap duduk berdampingan menghadap kamera.",
+      "gerak": "Zoom pelan; keduanya diam, pose netral."
+    },
+    {
+      "shot": 9,
+      "detik_mulai": 24,
+      "detik_selesai": 27,
+      "fungsi": "Warga menemukan",
+      "angle": "WIDE",
+      "deskripsi_visual": "Warga kecil di bawah pohon menatap ke atas; Dimas dan Wewe Gombel terlihat duduk berdampingan di dahan.",
+      "vo": "Warga berhenti, lentera bergetar.",
+      "vo_kata": 4,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot from below of a small group of Indonesian villagers seen mostly from behind as dark silhouettes, carrying warm amber lanterns looking up at Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals and Wewe Gombel, a gentle elderly Indonesian woman with extremely long black hair completely covering her face, wearing a modest long dark dress, with a soft hunched posture sitting side by side on a thick branch of one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog. No text, no watermark.",
+      "catatan_transisi": "Warga diam menatap ke atas, lentera stabil.",
+      "gerak": "Kabut tipis bergerak; warga, Dimas, Wewe, dan pohon diam."
+    },
+    {
+      "shot": 10,
+      "detik_mulai": 27,
+      "detik_selesai": 30,
+      "fungsi": "Dimas merasa aman",
+      "angle": "EXTREME CLOSE-UP",
+      "deskripsi_visual": "Tangan kecil Dimas menggenggam lengan pakaian gelap Wewe Gombel; wajah Dimas tenang di tepi frame, rambut panjang Wewe menutupi wajahnya.",
+      "vo": "Dimas justru merasa aman.",
+      "vo_kata": 4,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Extreme close-up of Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals, calm and unafraid, gently holding the dark sleeve of Wewe Gombel, a gentle elderly Indonesian woman with extremely long black hair completely covering her face, wearing a modest long dark dress, with a soft hunched posture, beside one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog. No text, no watermark.",
+      "catatan_transisi": "Genggaman Dimas tetap, pose selesai.",
+      "gerak": "Zoom pelan; genggaman dan wajah diam."
+    },
+    {
+      "shot": 11,
+      "detik_mulai": 30,
+      "detik_selesai": 33,
+      "fungsi": "Twist",
+      "angle": "PORTRAIT",
+      "deskripsi_visual": "Wewe Gombel membungkuk lembut melindungi Dimas di dahan, satu tangan memegang sisir, Dimas bersandar tenang; warga kecil diam di bawah.",
+      "vo": "Ia menyembunyikan anak yang ditelantarkan.",
+      "vo_kata": 5,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Portrait shot of Wewe Gombel, a gentle elderly Indonesian woman with extremely long black hair completely covering her face, wearing a modest long dark dress, with a soft hunched posture, protectively leaning beside Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals on a thick branch and holding a simple dark wooden comb, a small group of Indonesian villagers seen mostly from behind as dark silhouettes, carrying warm amber lanterns standing quietly far below beside one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog, sorrowful protective mood. No text, no watermark.",
+      "catatan_transisi": "Wewe dan Dimas tetap berdampingan, warga menatap dari bawah.",
+      "gerak": "Zoom pelan; semua tokoh diam dalam pose selesai."
+    },
+    {
+      "shot": 12,
+      "detik_mulai": 33,
+      "detik_selesai": 36,
+      "fungsi": "Dimas tak mau pulang",
+      "angle": "WIDE",
+      "deskripsi_visual": "Dari bawah, Dimas menggeleng pelan di dahan di samping Wewe Gombel; warga menurunkan lentera dan berhenti memanggil.",
+      "vo": "Dimas menggeleng... tak mau pulang.",
+      "vo_kata": 5,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot from below of Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals gently shaking his head while sitting beside Wewe Gombel, a gentle elderly Indonesian woman with extremely long black hair completely covering her face, wearing a modest long dark dress, with a soft hunched posture on a thick branch of one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog, a small group of Indonesian villagers seen mostly from behind as dark silhouettes, carrying warm amber lanterns below lowering their lanterns. No text, no watermark.",
+      "catatan_transisi": "Dimas tetap duduk di samping Wewe, warga diam di bawah.",
+      "gerak": "Zoom pelan; pose gelengan selesai dan semua diam."
+    },
+    {
+      "shot": 13,
+      "detik_mulai": 36,
+      "detik_selesai": 39,
+      "fungsi": "Aftermath + pertanyaan",
+      "angle": "WIDE",
+      "deskripsi_visual": "Pohon aren tua dalam kabut; Dimas dan Wewe Gombel menjadi siluet kecil berdampingan di dahan, jalan desa kosong dan lentera warga menjauh.",
+      "vo": "Anakmu pulang jam berapa tadi malam — kamu ingat?",
+      "vo_kata": 8,
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lantern light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of one ancient aren palm tree at the edge of an Indonesian village at night, thick dark trunk, broad arching fronds, hanging clusters of aren fruit, narrow dirt path, low grass, distant simple village houses with warm amber windows, grey-blue fog, Dimas, an eight-year-old Indonesian boy with short black hair, wearing a clean white koko shirt, dark trousers, and simple dark sandals and Wewe Gombel, a gentle elderly Indonesian woman with extremely long black hair completely covering her face, wearing a modest long dark dress, with a soft hunched posture as small quiet silhouettes sitting side by side on a thick branch, empty dirt path below and distant amber lanterns moving away, sorrowful still mood. No text, no watermark.",
+      "catatan_transisi": "End frame diam.",
+      "gerak": "Kabut melayang pelan; pohon dan siluet diam."
+    }
+  ],
+  "version": "v1 2026-12-06 — 13 shot x 3 detik = 39 detik"
+}
