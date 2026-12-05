@@ -1,0 +1,15 @@
+# Repo kisah-mistis-render — yang di-push HANYA file teks + .b64.
+# push_files konektor hanya terima UTF-8 max 16 MiB, TANPA binary.
+# Biner (webp/mp3/ttf/png) di-push sebagai *.b64, workflow decode di runner.
+*.webp
+*.mp3
+*.ttf
+*.png
+# generated / lokal saja (jangan push)
+clips/
+out/
+.venv-whisper/
+__pycache__/
+*.pyc
+# VO per-segmen tidak dibutuhkan di repo (audio final sudah dimix)
+vo/seg*.mp3
