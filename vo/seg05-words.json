@@ -1,0 +1,32 @@
+[
+  {
+    "word": "Jejak",
+    "start": 0.0,
+    "end": 0.44
+  },
+  {
+    "word": "kaki",
+    "start": 0.44,
+    "end": 0.74
+  },
+  {
+    "word": "berhenti",
+    "start": 0.74,
+    "end": 1.24
+  },
+  {
+    "word": "di",
+    "start": 1.24,
+    "end": 1.44
+  },
+  {
+    "word": "depan",
+    "start": 1.44,
+    "end": 1.74
+  },
+  {
+    "word": "rumah",
+    "start": 1.74,
+    "end": 1.96
+  }
+]

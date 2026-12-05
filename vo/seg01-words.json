@@ -1,0 +1,32 @@
+[
+  {
+    "word": "Satu",
+    "start": 0.0,
+    "end": 0.4
+  },
+  {
+    "word": "lentera",
+    "start": 0.4,
+    "end": 0.78
+  },
+  {
+    "word": "menyala",
+    "start": 0.78,
+    "end": 1.54
+  },
+  {
+    "word": "di",
+    "start": 1.54,
+    "end": 1.76
+  },
+  {
+    "word": "desa",
+    "start": 1.76,
+    "end": 2.08
+  },
+  {
+    "word": "mati",
+    "start": 2.08,
+    "end": 2.44
+  }
+]
