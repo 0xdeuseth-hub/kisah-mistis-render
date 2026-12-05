@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "title": "Leak di Pura Tua",
+  "style": {
+    "name": "Horor Storybook 2D",
+    "description": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Symmetrical compositions, one-point perspective. No text in the image, no watermark.",
+    "aspect_ratio": "9:16",
+    "resolution": "1152x2048"
+  },
+  "character_lock": {
+    "characters": [
+      {
+        "name": "Ayu",
+        "description": "Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture",
+        "reference_image": "images/ref-ayu.webp"
+      },
+      {
+        "name": "Leak guardian",
+        "description": "the Leak guardian, a tall dark shadow silhouette with very long black hair, glowing amber eyes, and only faint silhouettes of long fangs and a long tongue, no blood, no wounds, no gore",
+        "reference_image": "images/ref-leak.webp"
+      }
+    ],
+    "location_lock": {
+      "name": "Pelataran pura tua Bali",
+      "description": "one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog",
+      "reference_image": "images/ref-lokasi.webp"
+    },
+    "rule": "Karakter dan lokasi TERKUNCI. Ayu, Leak/bayangan, dan pura harus identik di semua scene. Deskripsi disalin kata per kata ke tiap image_prompt dan gambar referensi disertakan pada setiap permintaan generate."
+  },
+  "anatomy_check": "Cek anatomi Ayu tepat 2 tangan + 2 kaki, semua menempel, pose tari koheren; Leak hanya siluet gelap tanpa darah/luka/gore. Gambar rusak dibuang dan dibuat ulang bersih dari JSON + referensi, jangan ditambal/dikomposit.",
+  "scenes": [
+    {
+      "scene": 1,
+      "setting": "WIDE — Ayu kecil di tengah pelataran pura tua, bayangannya masih normal di lantai batu.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture dancing alone in the center of one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, her ordinary shadow cast on the stone floor, full moon above the split gate. No text, no watermark."
+    },
+    {
+      "scene": 2,
+      "setting": "PORTRAIT — Ayu dalam pose tari selesai, gerbang dan bale terlihat di belakang.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Portrait shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture holding a completed Balinese dance pose in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, calm and focused, oil lamps glowing beside the stone floor. No text, no watermark."
+    },
+    {
+      "scene": 3,
+      "setting": "EXTREME CLOSE-UP — Tangan Ayu dan selendang emas dalam pose tari selesai; bayangan tangan di batu.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Extreme close-up of the graceful hands and golden-yellow sash of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture in a completed dance gesture above the dark stone floor of one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, her hand shadow clearly cast on the stone. No text, no watermark."
+    },
+    {
+      "scene": 4,
+      "setting": "WIDE — Ayu sudah berhenti tegak, tetapi bayangannya masih dalam pose menari berbeda.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture standing still after stopping in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, while her dark shadow on the stone floor remains in a different dancing pose. No text, no watermark."
+    },
+    {
+      "scene": 5,
+      "setting": "PORTRAIT — Ayu membeku menatap lantai; bayangan penari bergerak sendiri dalam pose selesai.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Portrait shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture frozen and looking down in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, her separate dark dancer shadow on the stone floor holding an elegant dance pose unlike her body. No text, no watermark."
+    },
+    {
+      "scene": 6,
+      "setting": "EXTREME CLOSE-UP — Profil kepala bayangan di lantai batu dengan siluet taring samar.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Extreme close-up of a dark shadow profile on the stone floor of one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, showing only faint long fang silhouettes, the Leak guardian, a tall dark shadow silhouette with very long black hair, glowing amber eyes, and only faint silhouettes of long fangs and a long tongue, no blood, no wounds, no gore suggested entirely as shadow. No text, no watermark."
+    },
+    {
+      "scene": 7,
+      "setting": "EXTREME CLOSE-UP — Dua mata amber Leak menyala dari siluet rambut panjang di kegelapan gerbang.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Extreme close-up of the Leak guardian, a tall dark shadow silhouette with very long black hair, glowing amber eyes, and only faint silhouettes of long fangs and a long tongue, no blood, no wounds, no gore emerging only as a dark silhouette in the shadow of the split gate in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, two glowing amber eyes and very long hair. No text, no watermark."
+    },
+    {
+      "scene": 8,
+      "setting": "WIDE — Bayangan lidah panjang samar membentang di lantai; Ayu kecil dan diam.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture standing small and still in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, while a long faint tongue-shaped shadow stretches across the stone courtyard from the Leak guardian, a tall dark shadow silhouette with very long black hair, glowing amber eyes, and only faint silhouettes of long fangs and a long tongue, no blood, no wounds, no gore hidden in darkness. No text, no watermark."
+    },
+    {
+      "scene": 9,
+      "setting": "PORTRAIT — Ayu ketakutan namun tetap dalam kuda-kuda tari yang selesai.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Portrait shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture trembling but bravely holding a grounded completed dance stance in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, facing the dark shadow. No text, no watermark."
+    },
+    {
+      "scene": 10,
+      "setting": "WIDE — Ayu pose akhir menghadap bayangan Leak yang meniru dari seberang pelataran.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture in a final completed dance pose in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, facing the Leak guardian, a tall dark shadow silhouette with very long black hair, glowing amber eyes, and only faint silhouettes of long fangs and a long tongue, no blood, no wounds, no gore as a tall mirroring shadow across the courtyard. No text, no watermark."
+    },
+    {
+      "scene": 11,
+      "setting": "PORTRAIT — Siluet Leak membungkuk hormat di samping patung penjaga; Ayu tetap berdiri.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Portrait shot of the Leak guardian, a tall dark shadow silhouette with very long black hair, glowing amber eyes, and only faint silhouettes of long fangs and a long tongue, no blood, no wounds, no gore bowing respectfully beside a weathered guardian statue in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, while Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture stands calmly nearby. No text, no watermark."
+    },
+    {
+      "scene": 12,
+      "setting": "WIDE — Ayu selesai menari dan bayangannya kembali sejajar normal.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture finishing her dance in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, her shadow returned to a normal aligned shape on the stone floor, peaceful full moon and thinning fog. No text, no watermark."
+    },
+    {
+      "scene": 13,
+      "setting": "WIDE — Ayu kecil di pelataran sunyi menatap penonton; bayangan normal, gerbang dan bulan purnama.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber oil-lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. Wide shot of Ayu, an adult Balinese woman in her twenties, black hair in a neat bun with one white frangipani flower, wearing a modest dark maroon-purple Balinese dance kebaya with long sleeves, a golden-yellow dance sash, and a dark patterned kamen cloth, graceful dancer posture standing alone and looking toward the viewer in one ancient Balinese temple courtyard at night under a full moon, split candi bentar gate, a small open bale pavilion, two weathered guardian statues, dark stone courtyard floor, warm amber oil lamps, grey-blue fog, normal shadow at her feet, quiet aftermath under the full moon. No text, no watermark."
+    }
+  ]
+}
