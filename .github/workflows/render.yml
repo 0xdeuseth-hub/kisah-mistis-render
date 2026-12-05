@@ -1,0 +1,102 @@
+# Mesin render paralel 30 mesin — "Lentera Terakhir di Ujung Desa"
+# Desain (yuri, 2026-12-05): MATRIX 30 job, satu job per shot, tiap job render
+# SATU klip shot saja (720x1280), lalu job assemble gabungin + mux audio +
+# judul + karaoke, upload video final sebagai artifact. VM lokal HANYA download
+# artifact video final — VM tidak render.
+#
+# Repo: 0xdeuseth-hub/kisah-mistis-render (public). Repo root = root proyek ini
+# (assemble.py, images/, vo/, fog.png, fonts/, vo-efek-backsound-final.mp3).
+# Aset biner di-push sebagai file .b64 (push_files konektor hanya terima teks
+# UTF-8 max 16 MiB, TANPA binary) — tiap job decode dulu sebelum render.
+# File teks (assemble.py, vo/segNN-words.json, workflow ini) di-push apa adanya.
+#
+# Cara jalanin: Actions tab repo -> pilih workflow "Render Lentera 30 mesin" ->
+# Run workflow. Begitu job assemble selesai, download artifact
+# "lentera-terakhir-final" (out/lentera-terakhir-final.mp4, 720x1280 format-awal).
+# Klip per-shot (artifact clip-01..clip-30) disimpan 7 hari buat debug.
+
+name: Render Lentera 30 mesin
+
+on:
+  workflow_dispatch:  # jalanin manual dari tab Actions
+
+jobs:
+  shot:
+    name: shot ${{ matrix.shot }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shot: ["01","02","03","04","05","06","07","08","09","10",
+               "11","12","13","14","15","16","17","18","19","20",
+               "21","22","23","24","25","26","27","28","29","30"]
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Decode aset biner (.b64 -> webp/png)
+        run: |
+          find . -name '*.b64' -print0 | while IFS= read -r -d '' f; do
+            base64 -d "$f" > "${f%.b64}"
+          done
+          ls images/ | head -5
+          test -f fog.png && echo "fog.png OK"
+
+      - name: Render 1 klip shot ${{ matrix.shot }}
+        run: python3 assemble.py --shot ${{ matrix.shot }} --res 720
+
+      - name: Upload klip shot ${{ matrix.shot }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: clip-${{ matrix.shot }}
+          path: clips/c${{ matrix.shot }}.mp4
+          retention-days: 7
+
+  assemble:
+    name: assemble final
+    needs: shot
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg + pillow
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --break-system-packages -q pillow
+
+      - name: Decode aset biner (.b64 -> webp/png/mp3/ttf)
+        run: |
+          find . -name '*.b64' -print0 | while IFS= read -r -d '' f; do
+            base64 -d "$f" > "${f%.b64}"
+          done
+          test -f vo-efek-backsound-final.mp3 && echo "audio OK"
+          test -f fonts/Eater-Regular.ttf && echo "font Eater OK"
+          test -f fonts/DejaVuSans-Bold.ttf && echo "font DejaVu OK"
+          ls vo/seg*-words.json | wc -l
+
+      - name: Download 30 klip shot
+        uses: actions/download-artifact@v4
+        with:
+          pattern: clip-*
+          path: clips
+          merge-multiple: true
+
+      - name: Concat + judul + karaoke + mux audio
+        run: python3 assemble.py --assemble --res 720 --clips-dir clips
+
+      - name: Cek video final
+        run: |
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=width,height,codec_name \
+            -of default=nw=1 out/lentera-terakhir-final.mp4
+
+      - name: Upload video final
+        uses: actions/upload-artifact@v4
+        with:
+          name: lentera-terakhir-final
+          path: out/lentera-terakhir-final.mp4
+          retention-days: 90
