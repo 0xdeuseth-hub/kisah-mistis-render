@@ -1,0 +1,42 @@
+[
+  {
+    "word": "Anakmu",
+    "start": 0.0,
+    "end": 0.34
+  },
+  {
+    "word": "pulang",
+    "start": 0.34,
+    "end": 0.62
+  },
+  {
+    "word": "jam",
+    "start": 0.62,
+    "end": 0.78
+  },
+  {
+    "word": "berapa",
+    "start": 0.78,
+    "end": 1.02
+  },
+  {
+    "word": "tadi",
+    "start": 1.02,
+    "end": 1.22
+  },
+  {
+    "word": "malam —",
+    "start": 1.22,
+    "end": 1.6
+  },
+  {
+    "word": "kamu",
+    "start": 1.74,
+    "end": 2.08
+  },
+  {
+    "word": "ingat?",
+    "start": 2.08,
+    "end": 2.32
+  }
+]
