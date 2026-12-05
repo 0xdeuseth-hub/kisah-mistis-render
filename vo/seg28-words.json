@@ -1,0 +1,32 @@
+[
+  {
+    "word": "Kini",
+    "start": 0.0,
+    "end": 0.24
+  },
+  {
+    "word": "dia",
+    "start": 0.24,
+    "end": 0.44
+  },
+  {
+    "word": "berdiri",
+    "start": 0.44,
+    "end": 0.86
+  },
+  {
+    "word": "di",
+    "start": 0.86,
+    "end": 1.0
+  },
+  {
+    "word": "balik",
+    "start": 1.0,
+    "end": 1.26
+  },
+  {
+    "word": "rumah",
+    "start": 1.26,
+    "end": 1.46
+  }
+]
