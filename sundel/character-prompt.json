@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "title": "Sundel Bolong Penjaga Kos",
+  "style": {
+    "name": "Horor Storybook 2D",
+    "description": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Symmetrical compositions, one-point perspective. No text in the image, no watermark.",
+    "aspect_ratio": "9:16",
+    "resolution": "1152x2048"
+  },
+  "character_lock": {
+    "characters": [
+      {
+        "name": "Raka",
+        "description": "Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression",
+        "reference_image": "images/ref-raka.webp"
+      },
+      {
+        "name": "Sundel Bolong",
+        "description": "Sundel Bolong, a tall pale woman with very long black hair covering her face, wearing a long plain white dress, her back has a dark hollow hole of pure darkness, no blood, no wounds, no gore",
+        "reference_image": "images/ref-sundel.webp"
+      }
+    ],
+    "location_lock": {
+      "name": "Lorong kos-kosan tua",
+      "description": "one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end",
+      "reference_image": "images/ref-lokasi.webp"
+    },
+    "rule": "Karakter dan lokasi TERKUNCI. Raka, Sundel Bolong, dan lorong kos harus identik di semua scene. Deskripsi disalin kata per kata ke tiap image_prompt dan gambar referensi disertakan pada setiap permintaan generate."
+  },
+  "anatomy_check": "Cek anatomi Raka tepat 2 tangan + 2 kaki, semua menempel, pose koheren; Sundel Bolong hanya siluet pucat berbaju putih, lubang punggung digambarkan sebagai kegelapan murni tanpa darah/luka/gore. Gambar rusak dibuang dan dibuat ulang bersih dari JSON + referensi, jangan ditambal/dikomposit.",
+  "scenes": [
+    {
+      "scene": 1,
+      "setting": "WIDE — Raka kecil di tengah lorong kos tua, membawa tas dan kunci kamar, pintu-pintu bernomor di kiri kanan, lampu kuning berkedip.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Wide shot of Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression carrying a bag and a small room key, standing small in the middle of one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end. No text, no watermark."
+    },
+    {
+      "scene": 2,
+      "setting": "PORTRAIT — Raka memegang kunci di depan pintu kamarnya bernomor 7, lorong terlihat di belakang.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Portrait shot of Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression holding a small room key in front of his old wooden room door with a number 7 plate in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, calm and tense. No text, no watermark."
+    },
+    {
+      "scene": 3,
+      "setting": "EXTREME CLOSE-UP — Pintu kayu tua kamar sebelah, pelat nomor pudar, tangan Raka terangkat hendak mengetuk.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Extreme close-up of an old wooden door of the empty next room with a faded number plate in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, the raised hand of Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression about to knock. No text, no watermark."
+    },
+    {
+      "scene": 4,
+      "setting": "WIDE — Lorong kosong, pintu kamar sebelah sedikit terbuka, kabut menebal di ujung lorong.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Wide shot of the empty corridor of one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, the door of the empty next room slightly open with darkness behind it, no people, quiet and still. No text, no watermark."
+    },
+    {
+      "scene": 5,
+      "setting": "PORTRAIT — Raka menempelkan telinga ke pintu kamar sebelah, tangan di kusen pintu.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Portrait shot of Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression pressing his ear against the old wooden door of the empty next room in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, one hand on the door frame, listening intently. No text, no watermark."
+    },
+    {
+      "scene": 6,
+      "setting": "EXTREME CLOSE-UP — Celah pintu kamar sebelah, kegelapan pekat di baliknya, mata Raka mengintip dari samping.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Extreme close-up of a dark gap in the slightly open old wooden door of the empty next room, pure darkness behind it, in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, the eye of Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression peeking from the side. No text, no watermark."
+    },
+    {
+      "scene": 7,
+      "setting": "EXTREME CLOSE-UP — Siluet rambut hitam panjang menjuntai di ujung lorong yang gelap, lampu kuning berkedip.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Extreme close-up of a silhouette of very long black hair hanging down in the darkness at the far end of one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, the figure of Sundel Bolong, a tall pale woman with very long black hair covering her face, wearing a long plain white dress, her back has a dark hollow hole of pure darkness, no blood, no wounds, no gore barely visible in shadow. No text, no watermark."
+    },
+    {
+      "scene": 8,
+      "setting": "WIDE — Perempuan berbaju putih berdiri di ujung lorong membelakangi kamera, rambut panjang menutupi wajah, kabut tebal.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Wide shot of Sundel Bolong, a tall pale woman with very long black hair covering her face, wearing a long plain white dress, her back has a dark hollow hole of pure darkness, no blood, no wounds, no gore standing with her back to the viewer at the far end of one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, thick fog around her feet. No text, no watermark."
+    },
+    {
+      "scene": 9,
+      "setting": "PORTRAIT — Perempuan berbalik perlahan, punggungnya berlubang gelap seperti lubang kegelapan murni.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Portrait shot of Sundel Bolong, a tall pale woman with very long black hair covering her face, wearing a long plain white dress, her back has a dark hollow hole of pure darkness, no blood, no wounds, no gore turning slowly to show her back with the dark hollow hole in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end. No text, no watermark."
+    },
+    {
+      "scene": 10,
+      "setting": "WIDE — Dari lubang gelap di punggungnya terlihat kamar Raka — kasur, tas, dan kunci di atas meja.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Wide shot of Sundel Bolong, a tall pale woman with very long black hair covering her face, wearing a long plain white dress, her back has a dark hollow hole of pure darkness, no blood, no wounds, no gore standing in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, and through the dark hollow hole in her back a small boarding room is visible with a bed, a bag, and a small room key on a table. No text, no watermark."
+    },
+    {
+      "scene": 11,
+      "setting": "PORTRAIT — Sundel berdiri di samping pintu dengan pelat nomor 7 yang pudar; Raka menatap dari dekat.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Portrait shot of Sundel Bolong, a tall pale woman with very long black hair covering her face, wearing a long plain white dress, her back has a dark hollow hole of pure darkness, no blood, no wounds, no gore standing beside an old wooden door with a faded number 7 plate in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, while Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression stares from nearby. No text, no watermark."
+    },
+    {
+      "scene": 12,
+      "setting": "WIDE — Raka membeku di lorong, pintu kamarnya terbuka dan tasnya terlihat di dalam; siluet Sundel memudar dalam kabut.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Wide shot of Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression frozen in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, his room door open with his bag visible inside, the pale silhouette of Sundel Bolong, a tall pale woman with very long black hair covering her face, wearing a long plain white dress, her back has a dark hollow hole of pure darkness, no blood, no wounds, no gore fading into the fog. No text, no watermark."
+    },
+    {
+      "scene": 13,
+      "setting": "WIDE — Raka kecil sendirian di lorong sunyi menatap penonton, lampu kuning, kabut tipis.",
+      "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm yellow lamp light, grey-blue fog. Wide shot of Raka, a young Indonesian male university student in his early twenties, short black hair, wearing a plain dark blue t-shirt and grey shorts and sandals, nervous expression standing alone and looking toward the viewer in one old Indonesian boarding house corridor at night, a long narrow corridor with old wooden doors with number plates, one flickering yellow ceiling lamp, peeling pale green walls, worn tiled floor, grey-blue fog at the far end, quiet aftermath, his small room key in his hand. No text, no watermark."
+    }
+  ]
+}
