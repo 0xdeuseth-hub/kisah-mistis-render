@@ -1,0 +1,32 @@
+[
+  {
+    "word": "Tiap",
+    "start": 0.0,
+    "end": 0.26
+  },
+  {
+    "word": "Jumat",
+    "start": 0.26,
+    "end": 0.78
+  },
+  {
+    "word": "Sari",
+    "start": 0.98,
+    "end": 1.28
+  },
+  {
+    "word": "berubah",
+    "start": 1.28,
+    "end": 1.74
+  },
+  {
+    "word": "tanpa",
+    "start": 1.74,
+    "end": 2.14
+  },
+  {
+    "word": "sadar",
+    "start": 2.14,
+    "end": 2.54
+  }
+]
