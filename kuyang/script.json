@@ -1,0 +1,301 @@
+{
+ "backsound": {
+  "status": "file BELUM ADA di workspace, yuri bilang 'skip aja' (2026-12-04) — lanjut tanpa backsound untuk sekarang; pakai bed horor hasil generate (drone gelap) bila tersedia, seperti Lentera",
+  "track": "horror-04-lonceng-gelap.mp3"
+ },
+ "characters_locked": {
+  "kuyang": "a flying female head, long black hair trailing loose in the wind, dark silhouette with glowing amber eyes, dark shadowy tendrils hanging below the neck as a vague dark silhouette, no blood, no gore detail, no visible wound",
+  "kuyang_note": "Kuyang digambarkan SILUET GELAP saja — organ menggantung hanya siluet gelap samar, TANPA darah, TANPA luka detail, TANPA gore eksplisit. Wajah Kuyang = wajah Sari (reveal shot 8).",
+  "location": "one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing, dirt village road in front, grey-blue fog, palm and banana tree silhouettes at the edges",
+  "sari": "Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, calm face, slim build, carrying a small dark midwife bag"
+ },
+ "duration_seconds": 39,
+ "format": "YouTube Shorts horor, vertikal 720x1280",
+ "karaoke": {
+  "font_size_px": 70,
+  "lines": 1,
+  "margin_v": 210,
+  "note": "Teks VO per shot = teks karaoke. Tidak ada teks kiri atas per scene, tidak ada keyword di bawah."
+ },
+ "narrator": "Aoede via Speko — pelan, tenang, tempo sedikit lambat. '...' HANYA di shot 8, 11, 12 (reveal + twist + konfrontasi). JANGAN percepat narator.",
+ "sfx": [
+  {
+   "shot": 1,
+   "timing": "0-3s",
+   "usulan": "Desir angin malam + suara malam desa (jangkrik) tipis, di bawah narasi."
+  },
+  {
+   "shot": 4,
+   "timing": "9-12s",
+   "usulan": "Kepak/desir sayap samar saat bayangan melintas di atas bulan."
+  },
+  {
+   "shot": 6,
+   "timing": "15-18s",
+   "usulan": "Langkah kaki Sari menaiki tangga kayu, pelan (3 langkah)."
+  },
+  {
+   "shot": 10,
+   "timing": "27-30s",
+   "usulan": "Sunyi total — semua ambience dipotong sesaat, lalu dengung rendah tipis masuk."
+  }
+ ],
+ "shot_duration_seconds": 3,
+ "shot_durations": [
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0,
+  3.0
+ ],
+ "shots": [
+  {
+   "angle": "WIDE",
+   "catatan_transisi": "Kamera diam, desa diam. Pose akhir: kepala terbang diam mengambang di atas atap, menghadap ke arah jalan desa. Posisi dan arah hadap SAMA dengan awal shot 7 (kepala di atas atap).",
+   "deskripsi_visual": "Wide shot desa rumah panggung Kalimantan malam hari, bulan purnama redup. Di atas atap-atap, siluet kepala perempuan terbang dengan rambut panjang terurai. Kabut biru-abu di bawah. Title card 'KUYANG TERBANG MALAM' (Bebas Neue, putih outline hitam) tampil di tengah-atas layar selama detik 0-2.",
+   "detik_mulai": 0,
+   "detik_selesai": 3,
+   "fungsi": "HOOK",
+   "gerak": "Kabut melayang pelan ke kiri. Kepala terbang dan rumah DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Wide shot of a stilt house village in Kalimantan at night, one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing, dirt village road in front, grey-blue fog, palm and banana tree silhouettes at the edges, full moon dim in the dark blue sky, a flying female head, long black hair trailing loose in the wind, dark silhouette with glowing amber eyes, dark shadowy tendrils hanging below the neck as a vague dark silhouette, no blood, no gore detail, no visible wound, flying above the rooftops. No text, no watermark.",
+   "shot": 1,
+   "vo": "Malam Jumat, kepala terbang.",
+   "vo_kata": 4,
+   "vo_segmen": [
+    "Malam Jumat,",
+    "kepala terbang."
+   ]
+  },
+  {
+   "angle": "PORTRAIT",
+   "catatan_transisi": "Sari berhenti berdiri di ujung jalan, menghadap rumahnya, diam. Pose ini SAMA dengan posisi awal shot 3 (Sari menghadap rumah).",
+   "deskripsi_visual": "Sari dari samping, berjalan pulang di jalan desa malam hari, membawa tas bidan kecil di tangan. Di kejauhan, lampu teras rumah panggungnya menyala amber.",
+   "detik_mulai": 3,
+   "detik_selesai": 6,
+   "fungsi": "Tokoh masuk",
+   "gerak": "Sari melangkah masuk (SATU objek bergerak), lalu berhenti dalam pose netral. Background DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Portrait shot of Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, calm face, slim build, carrying a small dark midwife bag, seen in side profile, walking home along a dirt village road at night, one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing in the distance, grey-blue fog, palm and banana tree silhouettes at the edges. No text, no watermark.",
+   "shot": 2,
+   "vo": "Sari, bidan desa, pulang malam.",
+   "vo_kata": 5,
+   "vo_segmen": [
+    "Sari, bidan desa,",
+    "pulang malam."
+   ]
+  },
+  {
+   "angle": "WIDE",
+   "catatan_transisi": "Rumah diam, lampu teras menyala stabil. Sari diam di ujung jalan.",
+   "deskripsi_visual": "Rumah panggung Sari dari jalan desa. Lampu teras amber menyala, jendela gelap. Kabut merayap di tanah. Sari kecil di ujung jalan, menghadap rumah.",
+   "detik_mulai": 6,
+   "detik_selesai": 9,
+   "fungsi": "Suasana",
+   "gerak": "Kabut merayap pelan di tanah. Rumah dan Sari DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Wide shot of one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing, dirt village road in front, grey-blue fog, palm and banana tree silhouettes at the edges, dark windows, Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, calm face, slim build, carrying a small dark midwife bag, small figure at the end of the road facing the house. No text, no watermark.",
+   "shot": 3,
+   "vo": "Rumahnya panggung, lampunya menyala.",
+   "vo_kata": 4,
+   "vo_segmen": [
+    "Rumahnya panggung,",
+    "lampunya menyala."
+   ]
+  },
+  {
+   "angle": "EXTREME CLOSE-UP",
+   "catatan_transisi": "Bayangan selesai melintas, bulan kembali bersih dan diam. Frame sunyi.",
+   "deskripsi_visual": "Close-up bulan purnama redup — bayangan hitam kepala berambut panjang melintas cepat di depannya. Langit biru gelap, tanpa bintang.",
+   "detik_mulai": 9,
+   "detik_selesai": 12,
+   "fungsi": "Keanehan 1",
+   "gerak": "Bayangan melintas (SATU objek bergerak). Bulan dan langit DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant, grey-blue fog at the edges. Extreme close-up of a dim full moon in a dark blue night sky, a dark silhouette of a flying female head, long black hair trailing loose in the wind, dark silhouette with glowing amber eyes, dark shadowy tendrils hanging below the neck as a vague dark silhouette, no blood, no gore detail, no visible wound, passing quickly across the face of the moon. No text, no watermark.",
+   "shot": 4,
+   "vo": "Bayangan melintas di atas bulan.",
+   "vo_kata": 5,
+   "vo_segmen": [
+    "Bayangan melintas",
+    "di atas bulan."
+   ]
+  },
+  {
+   "angle": "EXTREME CLOSE-UP",
+   "catatan_transisi": "Tangan Sari berhenti di udara, tidak menyentuh rambut. Rambut diam menempel di tangga.",
+   "deskripsi_visual": "Close pada anak tangga kayu rumah panggung: sehelai rambut hitam panjang menempel basah, ujungnya menjuntai ke bawah. Tangan Sari terulur hendak menyentuhnya, berhenti di udara.",
+   "detik_mulai": 12,
+   "detik_selesai": 15,
+   "fungsi": "Bukti",
+   "gerak": "Ujung rambut bergoyang pelan (SATU objek). Tangan dan tangga DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Extreme close-up of the wooden stairs of one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing, a single long black hair stuck wet to a wooden step, its end dangling down, the hand of Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, reaching toward the hair and stopping in mid-air. No text, no watermark.",
+   "shot": 5,
+   "vo": "Rambut panjang menempel di tangga.",
+   "vo_kata": 5,
+   "vo_segmen": [
+    "Rambut panjang",
+    "menempel di tangga."
+   ]
+  },
+  {
+   "angle": "PORTRAIT",
+   "catatan_transisi": "Sari berhenti di anak tangga atas, kaki menapak, menghadap pintu teras. Pose ini SAMA dengan posisi awal shot 9 (Sari di atas tangga menghadap jalan).",
+   "deskripsi_visual": "Sari menaiki tangga kayu rumah panggungnya, satu kaki di anak tangga tengah, tangan memegang tas bidan. Lampu teras amber di atasnya. Ia menoleh sedikit ke atas, waspada.",
+   "detik_mulai": 15,
+   "detik_selesai": 18,
+   "fungsi": "Masuk lebih dalam",
+   "gerak": "Sari naik tangga tahap demi tahap (SATU objek bergerak): bawah tangga -> tengah tangga -> atas tangga. Background (rumah, jalan, kabut) TETAP dan IDENTIK antar state.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Portrait shot of Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, calm face, slim build, carrying a small dark midwife bag, climbing the wooden stairs of one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing above her, one foot on the middle step, glancing upward warily, grey-blue fog. No text, no watermark.",
+   "shot": 6,
+   "vo": "Naik tangga, jantung berdegup.",
+   "vo_kata": 4,
+   "vo_segmen": [
+    "Naik tangga,",
+    "jantung berdegup."
+   ]
+  },
+  {
+   "angle": "WIDE",
+   "catatan_transisi": "Kepala diam mengambang di atas atap, membelakangi kamera. Rumah dan lampu DIAM.",
+   "deskripsi_visual": "Dari halaman, kepala terbang itu mengambang tepat di atas atap rumah panggung Sari, membelakangi kamera, rambut panjang terurai ke bawah, siluet gelap organ menggantung samar. Lampu teras amber menyala di bawahnya.",
+   "detik_mulai": 18,
+   "detik_selesai": 21,
+   "fungsi": "Reveal 1",
+   "gerak": "Rambut terurai bergoyang pelan. Kepala, rumah, dan kabut DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Wide shot from the yard of one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing, dirt village road in front, grey-blue fog, a flying female head, long black hair trailing loose in the wind, dark silhouette with glowing amber eyes, dark shadowy tendrils hanging below the neck as a vague dark silhouette, no blood, no gore detail, no visible wound, hovering above the roof seen from behind, long hair hanging down toward the roof. No text, no watermark.",
+   "shot": 7,
+   "vo": "Di atas atap, kepala itu mengambang.",
+   "vo_kata": 6,
+   "vo_segmen": [
+    "Di atas atap,",
+    "kepala itu mengambang."
+   ]
+  },
+  {
+   "angle": "EXTREME CLOSE-UP",
+   "catatan_transisi": "Kepala selesai berbalik, menatap lurus ke kamera, diam. Pose akhir netral — kepala sudah berhenti bergerak.",
+   "deskripsi_visual": "Kepala terbang itu berbalik menghadap kamera — wajahnya wajah Sari sendiri, pucat, mata menyala amber, rambut hitam panjang terurai di sekeliling wajah. Siluet gelap di bawah leher.",
+   "detik_mulai": 21,
+   "detik_selesai": 24,
+   "fungsi": "Reveal 2 / ancaman",
+   "gerak": "Kepala berbalik pelan (SATU objek bergerak). Rambut dan latar DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber light, grey-blue fog at the edges. Extreme close-up of a flying female head, long black hair trailing loose in the wind, dark silhouette with glowing amber eyes, dark shadowy tendrils hanging below the neck as a vague dark silhouette, no blood, no gore detail, no visible wound, turned to face the camera, its face is the face of Sari, a woman in her thirties, Indonesian village midwife, long black hair in a low bun now loose and trailing, calm face, pale, glowing amber eyes staring straight at the viewer. No text, no watermark.",
+   "shot": 8,
+   "vo": "Kepala itu berbalik... wajahnya Sari.",
+   "vo_kata": 5,
+   "vo_segmen": [
+    "Kepala itu berbalik...",
+    "wajahnya Sari."
+   ]
+  },
+  {
+   "angle": "PORTRAIT",
+   "catatan_transisi": "Kepala berhenti turun di ketinggian teras, mengambang diam di depan Sari. Sari kaku di tangga.",
+   "deskripsi_visual": "Sari berdiri kaku di atas tangga rumah panggungnya, tas bidan terlepas dari genggaman, menatap ke atas. Kepala terbang itu turun perlahan mendekatinya dari langit, rambut terurai, mata menyala.",
+   "detik_mulai": 24,
+   "detik_selesai": 27,
+   "fungsi": "Eskalasi puncak",
+   "gerak": "Kepala turun perlahan (SATU objek bergerak). Sari, rumah, dan kabut DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Portrait shot of Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, calm face, slim build, standing stiff on the wooden stairs of one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing, looking up in fear, her small dark midwife bag slipping from her hand, a flying female head, long black hair trailing loose in the wind, dark silhouette with glowing amber eyes, dark shadowy tendrils hanging below the neck as a vague dark silhouette, no blood, no gore detail, no visible wound, descending slowly toward her from the sky. No text, no watermark.",
+   "shot": 9,
+   "vo": "Kepala itu turun mendekatinya perlahan.",
+   "vo_kata": 5,
+   "vo_segmen": [
+    "Kepala itu turun",
+    "mendekatinya perlahan."
+   ]
+  },
+  {
+   "angle": "EXTREME CLOSE-UP",
+   "catatan_transisi": "Mata Sari tetap membesar, diam menatap. Frame sunyi dan diam total.",
+   "deskripsi_visual": "Close-up mata Sari membesar, pantulan kecil cahaya amber di matanya, wajah tegang menahan napas. Latar gelap total — hanya wajahnya. Sunyi.",
+   "detik_mulai": 27,
+   "detik_selesai": 30,
+   "fungsi": "Sunyi",
+   "gerak": "— (diam total; sunyi sebelum twist).",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with a small warm amber reflection. Extreme close-up of the face of Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, calm face, eyes wide with fear, a small warm amber reflection in her eyes, holding her breath, dark background, total silence. No text, no watermark.",
+   "shot": 10,
+   "vo": "Sunyi, kepala berhenti mengambang.",
+   "vo_kata": 4,
+   "vo_segmen": [
+    "Sunyi,",
+    "kepala berhenti mengambang."
+   ]
+  },
+  {
+   "angle": "PORTRAIT",
+   "catatan_transisi": "Sari diam di teras, kepala diam mengambang di depannya. Warga diam di jendela. Twist dibiarkan meresap.",
+   "deskripsi_visual": "Sari di teras rumah panggungnya, menatap kepala terbang yang mengambang di depannya. Di jendela-jendela rumah tetangga yang gelap, siluet warga mengintip — mereka sudah tahu, tidak ada yang terkejut.",
+   "detik_mulai": 30,
+   "detik_selesai": 33,
+   "fungsi": "Twist",
+   "gerak": "— (diam; twist dibiarkan meresap).",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Portrait shot of Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, calm face, slim build, standing on the front terrace of one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing, staring at a flying female head, long black hair trailing loose in the wind, dark silhouette with glowing amber eyes, dark shadowy tendrils hanging below the neck as a vague dark silhouette, no blood, no gore detail, no visible wound, hovering in front of her, in the dark windows of neighbouring stilt houses, dark silhouettes of villagers peeking out, calm and unsurprised, grey-blue fog. No text, no watermark.",
+   "shot": 11,
+   "vo": "Tiap Jumat... Sari berubah tanpa sadar.",
+   "vo_kata": 6,
+   "vo_segmen": [
+    "Tiap Jumat...",
+    "Sari berubah tanpa sadar."
+   ]
+  },
+  {
+   "angle": "PORTRAIT",
+   "catatan_transisi": "Sari berhenti selangkah dari kepala, tangan terulur, diam. Kepala diam mengambang. Kedua pose netral.",
+   "deskripsi_visual": "Sari melangkah maju selangkah dari teras, mengulurkan tangan ke arah kepala terbang yang mengambang diam menunggunya. Mata kepala itu — mata Sari sendiri — menatapnya tenang, tidak menyerang.",
+   "detik_mulai": 33,
+   "detik_selesai": 36,
+   "fungsi": "Konfrontasi",
+   "gerak": "Sari melangkah maju (SATU objek bergerak), lalu berhenti dalam pose netral. Kepala, rumah, dan latar DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Dark teal-blue night palette dominant with warm amber lamp light, grey-blue fog. Portrait shot of Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, calm face, slim build, stepping forward from the front terrace of one wooden stilt house in Kalimantan at night, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, warm amber terrace lamp glowing, reaching one hand toward a flying female head, long black hair trailing loose in the wind, dark silhouette with glowing amber eyes, dark shadowy tendrils hanging below the neck as a vague dark silhouette, no blood, no gore detail, no visible wound, hovering still and waiting in front of her, its calm glowing amber eyes staring back at her. No text, no watermark.",
+   "shot": 12,
+   "vo": "Sari mendekat... kepala itu menunggu.",
+   "vo_kata": 5,
+   "vo_segmen": [
+    "Sari mendekat...",
+    "kepala itu menunggu."
+   ]
+  },
+  {
+   "angle": "WIDE",
+   "catatan_transisi": "Gambar terakhir diam — end frame. Tidak ada gerakan tokoh tersisa.",
+   "deskripsi_visual": "Subuh. Rumah panggung Sari dalam cahaya dingin biru-abu. Halaman kosong — hanya sehelai rambut hitam panjang tertinggal di anak tangga. Di jendela atas, siluet Sari berdiri diam menatap jalan desa yang berkabut.",
+   "detik_mulai": 36,
+   "detik_selesai": 39,
+   "fungsi": "Aftermath + pertanyaan",
+   "gerak": "Kabut tipis melayang pelan. Halaman dan rumah DIAM.",
+   "image_prompt": "Horor Storybook 2D, 2D storybook illustration, flat cel shading, clean black ink outlines, not real footage, not 3D. Cold grey-blue dawn light, thin grey fog, spiky black grass silhouettes along the bottom edge. Wide shot at dawn of one wooden stilt house in Kalimantan, steep thatched roof, weathered wooden plank walls, wooden stairs leading up to a front terrace, the terrace lamp now out, dirt village road in front, thin grey fog, the yard empty, a single long black hair left on a wooden step, the dark silhouette of Sari, a woman in her thirties, Indonesian village midwife, dark indigo kebaya with long sleeves and small buttons, dark brown selendang shawl draped over one shoulder, long black hair in a low bun, standing still at the upper window looking out at the foggy village road. No text, no watermark.",
+   "shot": 13,
+   "vo": "Kalau lehermu terasa ringan, berani ngaca?",
+   "vo_kata": 6,
+   "vo_segmen": [
+    "Kalau lehermu terasa ringan,",
+    "berani ngaca?"
+   ]
+  }
+ ],
+ "shots_count": 13,
+ "source": "Urban legend Kuyang — Kalimantan",
+ "style": "Horor Storybook 2D, flat cel shading, black ink outlines, dark teal-blue night, warm amber lamp light, grey-blue fog, spiky black grass silhouettes along the bottom edge. No text, no watermark.",
+ "title": "Kuyang Terbang Malam",
+ "title_card": {
+  "font": "Bebas Neue, putih outline hitam",
+  "position": "tengah-atas layar, turun 20% dari atas",
+  "text": "KUYANG TERBANG MALAM",
+  "timing": "detik 0-2"
+ },
+ "total_vo_kata": 64,
+ "twist": "Kuyang itu Sari sendiri — ia berubah tiap malam Jumat tanpa sadar, dan warga sudah lama tahu. Twist dua lapis: shot 8 reveal visual (wajah Kuyang = wajah Sari), shot 11 konfirmasi lewat VO.",
+ "version": "v1 2026-12-05 — 13 shot x 3 detik = 39 detik, 64 kata VO, 4-6 kata per shot, '...' hanya di shot 8, 11, 12 (disinkronkan ke VO final 2026-12-05)",
+ "vo_notes": {
+  "shot_11": "Nada misterius rendah. Tekan 'berubah tanpa sadar' — ini twist.",
+  "shot_12": "Jeda ekstra sebelum 'kepala itu menunggu' — sosok tidak menyerang, ia menunggu.",
+  "shot_13": "Pertanyaan penutup nadanya naik sedikit di akhir ('...berani ngaca?'), mengundang penonton menjawab di komentar. Pertanyaan asli dari brief ('Kalau kamu bangun dan lehermu terasa ringan — berani ngaca?') dipangkas jadi 6 kata supaya muat di slot 3 detik.",
+  "shot_8": "Dibisikkan (whisper). Tekan 'wajahnya Sari' — ini reveal."
+ }
+}
