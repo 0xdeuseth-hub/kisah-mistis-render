@@ -1,0 +1,27 @@
+[
+  {
+    "word": "Ini",
+    "start": 0.0,
+    "end": 0.16
+  },
+  {
+    "word": "bukan",
+    "start": 0.16,
+    "end": 0.4
+  },
+  {
+    "word": "rumah",
+    "start": 0.4,
+    "end": 0.9
+  },
+  {
+    "word": "ini",
+    "start": 1.5,
+    "end": 1.66
+  },
+  {
+    "word": "kandang",
+    "start": 1.66,
+    "end": 2.46
+  }
+]
