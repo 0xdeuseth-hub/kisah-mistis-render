@@ -1,0 +1,42 @@
+[
+  {
+    "word": "Kamu",
+    "start": 0.0,
+    "end": 0.3
+  },
+  {
+    "word": "yakin",
+    "start": 0.3,
+    "end": 0.76
+  },
+  {
+    "word": "kamar",
+    "start": 0.76,
+    "end": 1.2
+  },
+  {
+    "word": "kosmu",
+    "start": 1.2,
+    "end": 1.48
+  },
+  {
+    "word": "itu",
+    "start": 1.48,
+    "end": 1.6
+  },
+  {
+    "word": "kamar",
+    "start": 1.6,
+    "end": 1.88
+  },
+  {
+    "word": "nomor",
+    "start": 1.88,
+    "end": 2.08
+  },
+  {
+    "word": "berapa",
+    "start": 2.08,
+    "end": 2.36
+  }
+]

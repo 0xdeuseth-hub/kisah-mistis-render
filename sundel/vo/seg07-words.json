@@ -1,0 +1,32 @@
+[
+  {
+    "word": "Di",
+    "start": 0.0,
+    "end": 0.16
+  },
+  {
+    "word": "ujung",
+    "start": 0.16,
+    "end": 0.46
+  },
+  {
+    "word": "lorong",
+    "start": 0.46,
+    "end": 0.92
+  },
+  {
+    "word": "perempuan",
+    "start": 0.92,
+    "end": 1.8
+  },
+  {
+    "word": "berambut",
+    "start": 1.8,
+    "end": 2.12
+  },
+  {
+    "word": "panjang",
+    "start": 2.12,
+    "end": 2.52
+  }
+]
