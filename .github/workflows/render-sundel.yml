@@ -1,0 +1,154 @@
+# Mesin render paralel 13 mesin — "Sundel Bolong Penjaga Kos"
+# Desain: MATRIX 13 job, satu job per shot, tiap job render SATU klip shot
+# saja (1080x1920), lalu job assemble gabungin + mux audio + judul + karaoke,
+# upload video final sebagai artifact. VM lokal HANYA download artifact
+# video final — VM tidak render.
+#
+# STRUKTUR REPO (PENTING — jangan timpa Lentera):
+# Repo 0xdeuseth-hub/kisah-mistis-render saat ini berisi file-file judul lama di root/subfolder lain. Semua aset Sundel ada di
+# SUBFOLDER repo `sundel/` (assemble.py, images/, vo/, fog.png, fonts/,
+# vo-efek-backsound-final.mp3, SCRIPT.md, script.json, dll di dalam sundel/).
+# Workflow ini bekerja dari dalam subfolder itu: checkout repo -> cd sundel
+# -> decode .b64 di sundel/ -> python3 assemble.py ... -> artifact dari
+# sundel/out/. File workflow ini sendiri tetap di root repo
+# (.github/workflows/render-sundel.yml).
+# Aset biner di-push sebagai file .b64 (push_files konektor hanya terima teks
+# UTF-8 max 16 MiB, TANPA binary) — tiap job decode dulu sebelum render.
+# File teks (assemble.py, vo/segNN-words.json, workflow ini) di-push apa adanya.
+#
+# Cara jalanin: Actions tab repo -> pilih workflow "Render Sundel 13 mesin" ->
+# Run workflow. Begitu job assemble selesai, download artifact
+# "sundel-final" (sundel/out/sundel-bolong-penjaga-kos-1080p.mp4 master
+# 1080p + sundel-bolong-penjaga-kos-final.mp4 format-awal 720x1280). Klip per-shot (artifact clip-01..clip-13) disimpan
+# 7 hari buat debug.
+
+name: Render Sundel 13 mesin
+
+on:
+  workflow_dispatch:  # jalanin manual dari tab Actions
+  push:  # jalanin otomatis saat aset sundel/ di-push (subagent tidak bisa
+    # dispatch manual; commit hasil render balik pakai [skip ci] + path
+    # out-b64/ tidak masuk trigger, jadi tidak ada loop)
+    paths:
+      - 'sundel/assemble.py'
+      - 'sundel/SCRIPT.md'
+      - 'sundel/script.json'
+      - 'sundel/character-prompt.json'
+      - 'sundel/narasi-full.txt'
+      - 'sundel/vo/**'
+      - 'sundel/images/**'
+      - 'sundel/fog.png'
+      - 'sundel/fonts/**'
+      - 'sundel/vo-efek-backsound-final.mp3'
+      - '.github/workflows/render-sundel.yml'
+
+jobs:
+  shot:
+    name: shot ${{ matrix.shot }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shot: ["01","02","03","04","05","06","07","08","09","10",
+               "11","12","13"]
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Decode aset biner (.b64 -> webp/png)
+        run: |
+          cd sundel
+          find . -name '*.b64' -print0 | while IFS= read -r -d '' f; do
+            base64 -d "$f" > "${f%.b64}"
+          done
+          ls images/ | head -5
+          test -f fog.png && echo "fog.png OK"
+
+      - name: Render 1 klip shot ${{ matrix.shot }}
+        run: cd sundel && python3 assemble.py --shot ${{ matrix.shot }} --res 1080
+
+      - name: Upload klip shot ${{ matrix.shot }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: clip-${{ matrix.shot }}
+          path: sundel/clips/c${{ matrix.shot }}.mp4
+          retention-days: 7
+
+  assemble:
+    name: assemble final
+    needs: shot
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # untuk commit balik video final (chunked b64)
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg + pillow
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --break-system-packages -q pillow
+
+      - name: Decode aset biner (.b64 -> webp/png/mp3/ttf)
+        run: |
+          cd sundel
+          find . -name '*.b64' -print0 | while IFS= read -r -d '' f; do
+            base64 -d "$f" > "${f%.b64}"
+          done
+          test -f vo-efek-backsound-final.mp3 && echo "audio OK"
+          test -f fonts/Eater-Regular.ttf && echo "font Eater OK"
+          test -f fonts/DejaVuSans-Bold.ttf && echo "font DejaVu OK"
+          ls vo/seg*-words.json | wc -l
+
+      - name: Download 13 klip shot
+        uses: actions/download-artifact@v4
+        with:
+          pattern: clip-*
+          path: sundel/clips
+          merge-multiple: true
+
+      - name: Concat + judul + karaoke + mux audio
+        run: cd sundel && python3 assemble.py --assemble --res 1080 --clips-dir clips
+
+      - name: Cek video final
+        run: |
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=width,height,codec_name \
+            -of default=nw=1 sundel/out/sundel-bolong-penjaga-kos-1080p.mp4
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=width,height,codec_name \
+            -of default=nw=1 sundel/out/sundel-bolong-penjaga-kos-final.mp4
+
+      - name: Upload video final
+        uses: actions/upload-artifact@v4
+        with:
+          name: sundel-final
+          path: sundel/out/
+          retention-days: 90
+
+      - name: Commit video final balik ke repo (chunked b64)
+        # VM subagent tidak bisa download artifact; video final dikembalikan
+        # sebagai file teks agar bisa diambil lewat API: tiap mp4 di-base64
+        # lalu di-split 500 KB per chunk + MANIFEST.tsv (sha256 mp4).
+        # Path out-b64/ tidak masuk trigger push di atas -> tidak ada loop.
+        run: |
+          cd sundel
+          rm -rf out-b64 && mkdir -p out-b64
+          for f in out/sundel-bolong-penjaga-kos-1080p.mp4 out/sundel-bolong-penjaga-kos-final.mp4; do
+            base=$(basename "$f" .mp4)
+            sha256sum "$f" >> out-b64/MANIFEST.tsv
+            echo "$base.mp4 $(stat -c%s "$f") bytes" >> out-b64/MANIFEST.tsv
+            base64 -w0 "$f" > "out-b64/$base.mp4.b64"
+            split -b 500000 -d --additional-suffix=.part "out-b64/$base.mp4.b64" "out-b64/$base."
+            rm "out-b64/$base.mp4.b64"
+            ls "out-b64/$base."*.part | wc -l | xargs echo "$base.mp4 chunks:" >> out-b64/MANIFEST.tsv
+          done
+          cat out-b64/MANIFEST.tsv
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add out-b64
+          git commit -m "Sundel: video final (chunked b64) [skip ci]" || echo "nothing to commit"
+          git push
