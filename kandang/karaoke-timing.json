@@ -1,0 +1,408 @@
+{
+  "seg01": {
+    "shot": 1,
+    "start_seconds": 0.0,
+    "text": "Dinding roboh... upah tetap penuh.",
+    "words": [
+      {
+        "word": "Dinding",
+        "start": 0.0,
+        "end": 0.44
+      },
+      {
+        "word": "roboh",
+        "start": 0.44,
+        "end": 1.1
+      },
+      {
+        "word": "upah",
+        "start": 1.1,
+        "end": 1.68
+      },
+      {
+        "word": "tetap",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "word": "penuh",
+        "start": 1.92,
+        "end": 2.22
+      }
+    ]
+  },
+  "seg02": {
+    "shot": 2,
+    "start_seconds": 3.0,
+    "text": "Darno menerima proyek itu.",
+    "words": [
+      {
+        "word": "Darno",
+        "start": 3.0,
+        "end": 3.46
+      },
+      {
+        "word": "menerima",
+        "start": 3.46,
+        "end": 3.86
+      },
+      {
+        "word": "proyek",
+        "start": 3.86,
+        "end": 4.26
+      },
+      {
+        "word": "itu",
+        "start": 4.26,
+        "end": 4.5
+      }
+    ]
+  },
+  "seg03": {
+    "shot": 3,
+    "start_seconds": 6.0,
+    "text": "Rumah tanpa atap di sawah.",
+    "words": [
+      {
+        "word": "Rumah",
+        "start": 6.0,
+        "end": 6.56
+      },
+      {
+        "word": "tanpa",
+        "start": 6.56,
+        "end": 6.94
+      },
+      {
+        "word": "atap",
+        "start": 6.94,
+        "end": 7.44
+      },
+      {
+        "word": "di",
+        "start": 7.44,
+        "end": 7.7
+      },
+      {
+        "word": "sawah",
+        "start": 7.7,
+        "end": 8.18
+      }
+    ]
+  },
+  "seg04": {
+    "shot": 4,
+    "start_seconds": 9.0,
+    "text": "Pagi datang, dindingnya sudah roboh.",
+    "words": [
+      {
+        "word": "Pagi",
+        "start": 9.0,
+        "end": 9.26
+      },
+      {
+        "word": "datang",
+        "start": 9.26,
+        "end": 9.92
+      },
+      {
+        "word": "dindingnya",
+        "start": 10.28,
+        "end": 10.8
+      },
+      {
+        "word": "sudah",
+        "start": 10.8,
+        "end": 11.02
+      },
+      {
+        "word": "roboh",
+        "start": 11.02,
+        "end": 11.42
+      }
+    ]
+  },
+  "seg05": {
+    "shot": 5,
+    "start_seconds": 12.0,
+    "text": "Bata berserakan, jejak besar melintas.",
+    "words": [
+      {
+        "word": "Bata",
+        "start": 12.0,
+        "end": 12.3
+      },
+      {
+        "word": "berserakan",
+        "start": 12.3,
+        "end": 12.88
+      },
+      {
+        "word": "jejak",
+        "start": 13.38,
+        "end": 13.66
+      },
+      {
+        "word": "besar",
+        "start": 13.66,
+        "end": 13.9
+      },
+      {
+        "word": "melintas",
+        "start": 13.9,
+        "end": 14.5
+      }
+    ]
+  },
+  "seg06": {
+    "shot": 6,
+    "start_seconds": 15.0,
+    "text": "Darno masuk, palu di tangannya.",
+    "words": [
+      {
+        "word": "Darno",
+        "start": 15.0,
+        "end": 15.44
+      },
+      {
+        "word": "masuk",
+        "start": 15.44,
+        "end": 15.78
+      },
+      {
+        "word": "palu",
+        "start": 16.22,
+        "end": 16.58
+      },
+      {
+        "word": "di",
+        "start": 16.58,
+        "end": 16.72
+      },
+      {
+        "word": "tangannya",
+        "start": 16.72,
+        "end": 17.1
+      }
+    ]
+  },
+  "seg07": {
+    "shot": 7,
+    "start_seconds": 18.0,
+    "text": "Di sudut gelap, bayangan bergerak.",
+    "words": [
+      {
+        "word": "Di",
+        "start": 18.0,
+        "end": 18.126
+      },
+      {
+        "word": "sudut",
+        "start": 18.126,
+        "end": 18.44
+      },
+      {
+        "word": "gelap",
+        "start": 18.44,
+        "end": 18.82
+      },
+      {
+        "word": "bayangan",
+        "start": 19.08,
+        "end": 19.56
+      },
+      {
+        "word": "bergerak",
+        "start": 19.56,
+        "end": 20.02
+      }
+    ]
+  },
+  "seg08": {
+    "shot": 8,
+    "start_seconds": 21.0,
+    "text": "Sosok berbulu merobohkan dindingnya.",
+    "words": [
+      {
+        "word": "Sosok",
+        "start": 21.0,
+        "end": 21.46
+      },
+      {
+        "word": "berbulu",
+        "start": 21.46,
+        "end": 22.04
+      },
+      {
+        "word": "merobohkan",
+        "start": 22.04,
+        "end": 22.78
+      },
+      {
+        "word": "dindingnya",
+        "start": 22.78,
+        "end": 23.4
+      }
+    ]
+  },
+  "seg09": {
+    "shot": 9,
+    "start_seconds": 24.0,
+    "text": "Tembok runtuh... Darno membeku diam.",
+    "words": [
+      {
+        "word": "Tembok",
+        "start": 24.0,
+        "end": 24.3
+      },
+      {
+        "word": "runtuh",
+        "start": 24.3,
+        "end": 24.86
+      },
+      {
+        "word": "Darno",
+        "start": 25.1,
+        "end": 25.68
+      },
+      {
+        "word": "membeku",
+        "start": 25.68,
+        "end": 26.227
+      },
+      {
+        "word": "diam",
+        "start": 26.227,
+        "end": 26.54
+      }
+    ]
+  },
+  "seg10": {
+    "shot": 10,
+    "start_seconds": 27.0,
+    "text": "Sunyi... hanya angin malam berbisik.",
+    "words": [
+      {
+        "word": "Sunyi",
+        "start": 27.0,
+        "end": 27.62
+      },
+      {
+        "word": "hanya",
+        "start": 27.62,
+        "end": 28.5
+      },
+      {
+        "word": "angin",
+        "start": 28.5,
+        "end": 28.76
+      },
+      {
+        "word": "malam",
+        "start": 28.76,
+        "end": 29.04
+      },
+      {
+        "word": "berbisik",
+        "start": 29.04,
+        "end": 29.48
+      }
+    ]
+  },
+  "seg11": {
+    "shot": 11,
+    "start_seconds": 30.0,
+    "text": "Ini bukan rumah... ini kandang.",
+    "words": [
+      {
+        "word": "Ini",
+        "start": 30.0,
+        "end": 30.16
+      },
+      {
+        "word": "bukan",
+        "start": 30.16,
+        "end": 30.4
+      },
+      {
+        "word": "rumah",
+        "start": 30.4,
+        "end": 30.9
+      },
+      {
+        "word": "ini",
+        "start": 31.5,
+        "end": 31.66
+      },
+      {
+        "word": "kandang",
+        "start": 31.66,
+        "end": 32.46
+      }
+    ]
+  },
+  "seg12": {
+    "shot": 12,
+    "start_seconds": 33.0,
+    "text": "Upah penuh... harga agar tinggal.",
+    "words": [
+      {
+        "word": "Upah",
+        "start": 33.0,
+        "end": 33.38
+      },
+      {
+        "word": "penuh",
+        "start": 33.38,
+        "end": 33.82
+      },
+      {
+        "word": "harga",
+        "start": 33.82,
+        "end": 34.78
+      },
+      {
+        "word": "agar",
+        "start": 34.78,
+        "end": 35.12
+      },
+      {
+        "word": "tinggal",
+        "start": 35.12,
+        "end": 35.48
+      }
+    ]
+  },
+  "seg13": {
+    "shot": 13,
+    "start_seconds": 36.0,
+    "text": "Hancur lagi. Lanjut, atau kabur?",
+    "words": [
+      {
+        "word": "Hancur",
+        "start": 36.0,
+        "end": 36.56
+      },
+      {
+        "word": "lagi",
+        "start": 36.56,
+        "end": 36.8
+      },
+      {
+        "word": "Lanjut",
+        "start": 37.5,
+        "end": 38.0
+      },
+      {
+        "word": "atau",
+        "start": 38.0,
+        "end": 38.44
+      },
+      {
+        "word": "kabur",
+        "start": 38.44,
+        "end": 38.76
+      }
+    ]
+  }
+}
